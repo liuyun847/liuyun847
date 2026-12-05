@@ -72,7 +72,6 @@ vision-cli = "tools"
 vlm-gui-tools = "tools"
 divination = "tools"
 
-demo = "learning"
 learn = "learning"
 
 ok-wuthering-waves = "fork"
