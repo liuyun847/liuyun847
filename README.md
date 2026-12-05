@@ -43,7 +43,6 @@ DeepSeek Harness(DSH)的宿主插件与 Web 客户端插件。
 
 | 仓库 | 说明 |
 |---|---|
-| [demo](https://github.com/liuyun847/demo) | Godot 游戏开发示例项目 |
 | [learn](https://github.com/liuyun847/learn) | Python 学习项目 |
 
 ## Fork
