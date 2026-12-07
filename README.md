@@ -5,7 +5,7 @@ Repository index — plugins and tools.
 这里是 [liuyun847](https://github.com/liuyun847) 名下公开仓库的索引，按用途分组，方便查找。
 
 <!-- AUTO:START -->
-最后更新：2026-12-06
+最后更新：2026-12-07
 
 ## DSH 插件
 
@@ -13,18 +13,7 @@ DeepSeek Harness(DSH)的宿主插件与 Web 客户端插件。
 
 | 仓库 | 说明 |
 |---|---|
-| [dsh-agent-preset-coordinator](https://github.com/liuyun847/dsh-agent-preset-coordinator) | DSH 预设组合包:协调者预设 + project-coordination 技能与校验工具 (DeepSeek Harness) |
-| [dsh-client-ui-peak-valley](https://github.com/liuyun847/dsh-client-ui-peak-valley) | DSH 客户端插件:模型选择按钮左侧显示 DeepSeek API 峰/谷价状态(绿=谷,橙=峰) |
-| [dsh-client-ui-session-rail](https://github.com/liuyun847/dsh-client-ui-session-rail) | DSH 客户端插件:侧边栏收起时在左侧空白区竖排显示活跃会话横条 (DeepSeek Harness) |
-| [dsh-client-ui-turn-chime](https://github.com/liuyun847/dsh-client-ui-turn-chime) | DSH 客户端插件:AI 回复完成时播放双音提示音 (DeepSeek Harness) |
-| [dsh-host-goal-subagent-gate](https://github.com/liuyun847/dsh-host-goal-subagent-gate) | DSH 宿主插件:有在飞子代理时压住 goal 自动续轮,避免空转烧额度 (DeepSeek Harness) |
-| [dsh-host-ptc-lazy](https://github.com/liuyun847/dsh-host-ptc-lazy) | DSH 宿主插件:把 ptc 会话系统提示词里的全量工具签名换成按组懒加载(签名注入对话尾部,不破缓存) |
-| [dsh-host-restart](https://github.com/liuyun847/dsh-host-restart) | DSH 宿主插件:给模型一个 restart_dsh 工具,重启 dsh 后自动恢复原会话续跑 (DeepSeek Harness) |
-| [dsh-host-sl](https://github.com/liuyun847/dsh-host-sl) | DSH 宿主插件:活跃工作表+崩溃重启后冷恢复唤醒未完成会话并附断点,子代理接续结果回报父会话 (DeepSeek Harness) |
-| [dsh-host-task-board](https://github.com/liuyun847/dsh-host-task-board) | DSH 宿主插件:协调者预设专用的共享任务板工具 task_board,落宿主领域存储跨重启存活 (DeepSeek Harness) |
-| [dsh-host-tool-layering](https://github.com/liuyun847/dsh-host-tool-layering) | DSH 宿主插件:按前缀把整组工具从模型可见工具表摘掉,改由技能当说明书,省上下文 (DeepSeek Harness) |
-| [dsh-llm-auto](https://github.com/liuyun847/dsh-llm-auto) | DSH 宿主插件:注册 auto 模型,按有序回退链在多条 provider+model 间静默切换 (DeepSeek Harness) |
-| [dsh-skill-toggle](https://github.com/liuyun847/dsh-skill-toggle) | DSH 插件:把名单里的技能标成模型不可调用(模型目录与 skill 工具看不到),用户 /名字 仍可用,带设置页开关 (DeepSeek Harness) |
+| [dsh-plugins](https://github.com/liuyun847/dsh-plugins) | DSH（DeepSeek Harness）插件合集：20 个宿主插件与 Web 客户端插件合并为一个仓库，其中 dsh-host-task-board 与 dsh-client-ui-turn-chime 已弃用，保留供历史参考 |
 
 ## 工具与项目
 
