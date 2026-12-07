@@ -59,11 +59,6 @@ intro = "还没归类的仓库，补进 repos.toml 或给它打个 topic 即可�
 
 # 显式映射：仓库名 = 组 id（优先级最高，用来纠正 dsh- 前缀这类粗规则的误判）
 [repos]
-dsh-llm-auto = "dsh-plugin"
-dsh-host-restart = "dsh-plugin"
-dsh-client-ui-session-rail = "dsh-plugin"
-dsh-client-ui-peak-valley = "dsh-plugin"
-dsh-client-ui-turn-chime = "dsh-plugin"
 
 crafting-calculator = "tools"
 adaptive-reader = "tools"
