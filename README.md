@@ -5,7 +5,7 @@ Repository index — plugins and tools.
 这里是 [liuyun847](https://github.com/liuyun847) 名下公开仓库的索引，按用途分组，方便查找。
 
 <!-- AUTO:START -->
-最后更新：2026-12-17
+最后更新：2026-12-18
 
 ## DSH 插件
 
@@ -13,6 +13,7 @@ DeepSeek Harness(DSH)的宿主插件与 Web 客户端插件。
 
 | 仓库 | 说明 |
 |---|---|
+| [dsh-coordinator-suite](https://github.com/liuyun847/dsh-coordinator-suite) | DSH（DeepSeek Harness）协调者套件：协调者预设核心插件（任务看板、信箱、隐藏预设、防空转门禁、PTC 懒加载）与 auto 模型路由，可在干净的 DSH 0.3.0-rc.3 上独立安装 | Coordinator preset core plugins + auto routing, clean-DSH ready |
 | [dsh-plugins](https://github.com/liuyun847/dsh-plugins) | DSH（DeepSeek Harness）插件合集：20 个宿主插件与 Web 客户端插件合并为一个仓库，其中 dsh-host-task-board 与 dsh-client-ui-turn-chime 已弃用，保留供历史参考 |
 
 ## 工具与项目
