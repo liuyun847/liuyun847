@@ -1,28 +1,26 @@
 # liuyun847
 
-Repository index — plugins and tools.
-
-这里是 [liuyun847](https://github.com/liuyun847) 名下公开仓库的索引，按用途分组，方便查找。
+这里按用途列出 [liuyun847](https://github.com/liuyun847) 名下的公开仓库，方便查找。点仓库名进入对应项目，后面的说明用一句话告诉你它是什么。
 
 <!-- AUTO:START -->
-最后更新：2026-12-19
+最后更新：2026-12-20
 
 ## DSH 插件
 
-DeepSeek Harness(DSH)的宿主插件与 Web 客户端插件。
+给 DeepSeek Harness（DSH）装的插件：有的在后台运行（宿主插件），有的在浏览器界面里增加页面（Web 客户端插件）。
 
 | 仓库 | 说明 |
 |---|---|
-| [dsh-coordinator-suite](https://github.com/liuyun847/dsh-coordinator-suite) | DSH（DeepSeek Harness）协调者套件：协调者预设核心插件（任务看板、信箱、隐藏预设、防空转门禁、PTC 懒加载）与 auto 模型路由，可在干净的 DSH 0.3.0-rc.3 上独立安装 | Coordinator preset core plugins + auto routing, clean-DSH ready |
-| [dsh-plugins](https://github.com/liuyun847/dsh-plugins) | DSH（DeepSeek Harness）插件合集：20 个宿主插件与 Web 客户端插件合并为一个仓库，其中 dsh-host-task-board 与 dsh-client-ui-turn-chime 已弃用，保留供历史参考 |
+| [dsh-coordinator-suite](https://github.com/liuyun847/dsh-coordinator-suite) | 协调者套件：让 DSH 主会话拆任务、派后台子代理执行并验收，带任务看板、信箱与模型自动回退；可在干净的 DSH 0.3.0-rc.3 上独立安装。 |
+| [dsh-plugins](https://github.com/liuyun847/dsh-plugins) | DSH 插件合集：20 个插件（后台插件与浏览器界面插件）放在一个仓库里；其中 dsh-host-task-board 与 dsh-client-ui-turn-chime 已弃用，保留供历史参考。 |
 
 ## 工具与项目
 
 | 仓库 | 说明 |
 |---|---|
-| [adaptive-reader](https://github.com/liuyun847/adaptive-reader) | 阅读文本自适应重写工具：段锚点→概念清单→逐段改写→事实锚校验→阅读器（Python/uv） |
+| [adaptive-reader](https://github.com/liuyun847/adaptive-reader) | 自适应阅读工具：先了解你的背景，再把文本改写成更贴合你的版本，并可在本地阅读器里对照原文阅读（Python/uv）。 |
 | [crafting-calculator](https://github.com/liuyun847/crafting-calculator) | 自动化建造游戏通用合成计算器，支持多游戏配方、生产链计算和路径对比 |
-| [deepseek-chat](https://github.com/liuyun847/deepseek-chat) | DeepSeek 安卓对话客户端（PWA + WebView 壳）：多端同步、APK 打包链、本机 Web 服务 |
+| [deepseek-chat](https://github.com/liuyun847/deepseek-chat) | DeepSeek 安卓对话客户端，支持多端同步。 |
 | [divination](https://github.com/liuyun847/divination) | 三枚铜钱法起卦 CLI 工具，结合 AI 进行解卦 |
 | [lambda-calculus](https://github.com/liuyun847/lambda-calculus) | 零依赖的 Python λ 演算迷你语言：解析变量、抽象与应用，支持最左最外 β/η 归约，并附 Python 原生 lambda 对照演示。 |
 | [text2video](https://github.com/liuyun847/text2video) | 文案转视频：edge-tts 配音 + 滚动字幕 + ffmpeg 合成 |

@@ -33,7 +33,7 @@ exclude = ["liuyun847"]
 [[groups]]
 id = "dsh-plugin"
 title = "DSH 插件"
-intro = "DeepSeek Harness(DSH)的宿主插件与 Web 客户端插件。"
+intro = "给 DeepSeek Harness（DSH）装的插件：有的在后台运行（宿主插件），有的在浏览器界面里增加页面（Web 客户端插件）。"
 
 [[groups]]
 id = "dsh-experiment"
@@ -72,6 +72,10 @@ learn = "learning"
 ok-wuthering-waves = "fork"
 
 # 可选的说明覆盖表：仓库名 = "自定义说明"，只影响 README 里的说明列，不改 GitHub 仓库设置。
-# 留空或整张表删掉都行；写法示例（取消注释即生效）：
-# text2video = "自定义说明（不写就用 GitHub 上的描述原文）"
+# 这里用短句先说清每个项目是什么、做什么；详细机制留在各仓库 README。
+# 要恢复 GitHub 上的 description 原文，删掉对应行即可。
 [descriptions]
+dsh-coordinator-suite = "协调者套件：让 DSH 主会话拆任务、派后台子代理执行并验收，带任务看板、信箱与模型自动回退；可在干净的 DSH 0.3.0-rc.3 上独立安装。"
+dsh-plugins = "DSH 插件合集：20 个插件（后台插件与浏览器界面插件）放在一个仓库里；其中 dsh-host-task-board 与 dsh-client-ui-turn-chime 已弃用，保留供历史参考。"
+adaptive-reader = "自适应阅读工具：先了解你的背景，再把文本改写成更贴合你的版本，并可在本地阅读器里对照原文阅读（Python/uv）。"
+deepseek-chat = "DeepSeek 安卓对话客户端，支持多端同步。"
