@@ -22,6 +22,7 @@
 | [crafting-calculator](https://github.com/liuyun847/crafting-calculator) | 自动化建造游戏通用合成计算器，支持多游戏配方、生产链计算和路径对比 |
 | [deepseek-chat](https://github.com/liuyun847/deepseek-chat) | DeepSeek 安卓对话客户端，支持多端同步。 |
 | [divination](https://github.com/liuyun847/divination) | 三枚铜钱法起卦 CLI 工具，结合 AI 进行解卦 |
+| [edge-page-scroll-tuner](https://github.com/liuyun847/edge-page-scroll-tuner) | Microsoft Edge / Chromium 浏览扩展：滚动步长默认50%，150ms对称缓动短按、FIFO连点、默认10步/秒可配置长按；仅storage，无联网。 |
 | [lambda-calculus](https://github.com/liuyun847/lambda-calculus) | 零依赖的 Python λ 演算迷你语言：解析变量、抽象与应用，支持最左最外 β/η 归约，并附 Python 原生 lambda 对照演示。 |
 | [text2video](https://github.com/liuyun847/text2video) | 文案转视频：edge-tts 配音 + 滚动字幕 + ffmpeg 合成 |
 | [vision-cli](https://github.com/liuyun847/vision-cli) | 图片分析命令行工具，可以作为 Skill 使用，使纯文本模型能够理解图片 |
